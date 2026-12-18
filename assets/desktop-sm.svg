@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="230" viewBox="0 0 620 230" role="img" aria-labelledby="title">
+<title id="title">Makise Kurisu Desktop Pet · She flinches when my coding agent hits an error.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.m{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+
+@keyframes love{0%,20%,38%,100%{transform:scale(1)}12%,28%{transform:scale(1.16)}}
+.love{transform-origin:113px 81px;animation:love 3.7s ease-in-out infinite}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-11px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3.5"/></filter>
+<pattern id="mesh" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M.5 18V.5H18" stroke="#b9d5ff" opacity=".08" fill="none"/></pattern>
+<linearGradient id="bg"><stop stop-color="#38212c"/><stop offset=".57" stop-color="#121620"/><stop offset="1" stop-color="#11151f"/></linearGradient><linearGradient id="fade"><stop stop-color="#141822" stop-opacity="0"/><stop offset="1" stop-color="#141822"/></linearGradient><clipPath id="card"><rect x="0" y="0" width="620" height="230" rx="14" fill="white" /></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect x="0" y="0" width="620" height="230" rx="14" fill="url(#bg)" /><g transform="translate(385 -2) scale(.82)"><rect x="0" y="0" width="290" height="180" rx="0" fill="url(#mesh)" /><path d="M16 152H262" fill="none" stroke="#66414d" stroke-width="2" /><rect x="62" y="134" width="117" height="17" rx="3" fill="#a46560" /><rect x="65" y="135" width="93" height="11" rx="3" fill="#e5a88a" /><rect x="38" y="24" width="171" height="115" rx="12" fill="#995760" /><rect x="34" y="21" width="158" height="115" rx="10" fill="#f0b792" /><rect x="35" y="21" width="154" height="108" rx="10" fill="#ffdbad" /><rect x="45" y="32" width="136" height="86" rx="12" fill="#bd7864" /><rect x="49" y="35" width="129" height="81" rx="12" fill="#432933" /><rect x="53" y="38" width="121" height="75" rx="12" fill="#1b2031" /><path d="M57 46H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 51H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 56H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 61H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 66H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 71H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 76H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 81H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 86H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 91H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 96H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 101H170" fill="none" stroke="#383042" stroke-width="1" /><path d="M57 106H170" fill="none" stroke="#383042" stroke-width="1" /><g class="love"><path fill="#ff5079" filter="url(#glow)" d="M89 66h6v-6h12v6h6v6h1v-6h6v-6h12v6h6v18h-6v6h-6v6h-6v6h-13v-6h-6v-6h-6v-6h-6Z"/><path fill="#ff8491" d="M89 66h6v-6h12v6h6v6h1v-6h6v-6h12v6h6v18h-6v6h-6v6h-6v6h-13v-6h-6v-6h-6v-6h-6Z"/><rect x="96" y="67" width="10" height="5" rx="0" fill="#ffdbcc" /></g>
+<circle cx="168" cy="124" r="3" fill="#44b59d" /><rect x="53" y="122" width="22" height="4" rx="1" fill="#99565c" /><rect x="196" y="39" width="10" height="3" rx="0" fill="#5d3943" /><rect x="196" y="46" width="10" height="3" rx="0" fill="#5d3943" /><rect x="196" y="53" width="10" height="3" rx="0" fill="#5d3943" /><rect x="196" y="60" width="10" height="3" rx="0" fill="#5d3943" /><rect x="196" y="67" width="10" height="3" rx="0" fill="#5d3943" /><rect x="196" y="74" width="10" height="3" rx="0" fill="#5d3943" /><path d="M240 113Q268 108 258 128Q254 134 241 134" fill="none" stroke="#ffbea2" stroke-width="6" /><rect x="201" y="102" width="45" height="49" rx="8" fill="#c6585e" /><rect x="202" y="103" width="35" height="44" rx="7" fill="#ff8478" /><rect x="201" y="100" width="45" height="10" rx="5" fill="#ffbfa3" /><rect x="205" y="102" width="37" height="6" rx="3" fill="#502f3f" /><path d="M216 94c-10-12 10-12 0-25" fill="none" stroke="#ffdfcb" stroke-width="2.5" style="animation:steam 3s ease-in-out -0.0s infinite"/><path d="M229 94c-10-12 10-12 0-25" fill="none" stroke="#ffdfcb" stroke-width="2.5" style="animation:steam 3s ease-in-out -1.5s infinite"/></g>
+<rect x="0" y="118" width="620" height="112" rx="0" fill="#131721" /><text x="24" y="38" fill="#ff9c9e" font-size="19" class="m" letter-spacing="2">03  /  DESKTOP</text>
+<text x="24" y="92" fill="#fff4e6" font-size="35" class="s" font-weight="700">Kurisu Desktop Pet</text>
+<text x="24" y="162" fill="#edf1fa" font-size="24" class="s" >She flinches when my coding agent hits an error.</text>
+<text x="24" y="202" fill="#ff9c9e" font-size="20" class="m" >Electron  /  JavaScript  /  macOS + Windows</text>
+<rect x="1" y="1" width="618" height="228" rx="13" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/></g>
+
+</svg>

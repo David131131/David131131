@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="960" height="76" viewBox="0 0 960 76" role="img" aria-labelledby="title">
+  <title id="title">El Psy Kongroo.</title>
+  <style>
+    .pulse { stroke-dashoffset: -443; animation: sweep 6.4s linear infinite; }
+    .tip { stroke-dashoffset: -547; animation: tip 6.4s linear infinite; }
+    @keyframes sweep { from { stroke-dashoffset: 108; } to { stroke-dashoffset: -1004; } }
+    @keyframes tip { from { stroke-dashoffset: 4; } to { stroke-dashoffset: -1108; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .tip { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="48" height="48" y="14" patternUnits="userSpaceOnUse">
+      <path d="M0 .5H48M.5 0V48" stroke="#24303d"/>
+      <path d="M0 12.5H48M0 24.5H48M0 36.5H48M12.5 0V48M24.5 0V48M36.5 0V48" stroke="#17212c"/>
+    </pattern>
+    <linearGradient id="v" x2="0" y2="1">
+      <stop stop-color="#0d1117"/><stop offset=".5" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="h">
+      <stop stop-color="#0d1117"/><stop offset=".13" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="phosphor">
+      <stop stop-color="#344556"/><stop offset=".52" stop-color="#b46b43"/>
+      <stop offset="1" stop-color="#344556"/>
+    </linearGradient>
+    <filter id="bloom" filterUnits="userSpaceOnUse" x="0" y="0" width="720" height="76">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <path id="wave" pathLength="1000" d="M32 38H113
+      c14 0 15-3 21-3s7 6 13 6 7-3 18-3H226
+      c18 0 19-5 28-5s10 11 16 11 9-18 15-18 8 28 14 28
+      9-40 15-40 9 50 15 50 8-46 14-46 9 33 15 33
+      8-23 14-23 9 16 15 16 9-6 26-6H476
+      c14 0 19-5 25-5s8 13 14 13 8-17 14-17 9 14 15 14 9-5 24-5H686"/>
+  </defs>
+  <rect width="960" height="76" rx="8" fill="#0d1117"/>
+  <g transform="translate(10 0)">
+    <rect width="696" height="76" fill="url(#grid)"/>
+    <rect width="696" height="76" fill="url(#v)"/>
+    <rect width="696" height="76" fill="url(#h)"/>
+  </g>
+  <path d="M32 38H686" stroke="#304155" stroke-dasharray="1 5"/>
+  <g fill="none" stroke-linejoin="round">
+    <use xlink:href="#wave" stroke="url(#phosphor)" stroke-width="1.5"/>
+    <g class="pulse">
+      <use xlink:href="#wave" stroke="#e97431" stroke-opacity=".7" stroke-width="1.6" stroke-dasharray="104 1200"/>
+      <use xlink:href="#wave" stroke="#ff630f" stroke-width="6" stroke-dasharray="0 78 26 1200" filter="url(#bloom)"/>
+      <use xlink:href="#wave" stroke="#ffac56" stroke-width="2" stroke-dasharray="0 58 46 1200"/>
+      <use xlink:href="#wave" stroke="#fff2ce" stroke-width="2" stroke-dasharray="0 91 13 1200"/>
+    </g>
+    <use class="tip" xlink:href="#wave" stroke="#fff8e1" stroke-width="4" stroke-dasharray=".2 1200" stroke-linecap="round"/>
+  </g>
+  <path d="M719.5 24V52" stroke="#303945"/>
+  <text x="748" y="44.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="19" letter-spacing=".5" fill="#f7d7b2">El Psy Kongroo.</text>
+</svg>
