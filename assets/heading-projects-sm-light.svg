@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="40" viewBox="0 0 560 40" role="img" aria-labelledby="title">
+<title id="title">Projects — 未来ガジェット研究所</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}.tab{font-variant-numeric:tabular-nums}</style>
+<rect x="4" y="16.5" width="9" height="9" rx="1.5" fill="#c94e14" transform="rotate(45 8.5 21)"/>
+<text x="22" y="28" fill="#1f1b18" font-size="20" font-weight="700">Projects</text>
+<text x="112" y="27" fill="#61584f" font-size="11.5" class="m">未来ガジェット研究所</text>
+<path d="M258 21H454.0" stroke="#d8cfc1" stroke-width="1"/>
+<path d="M262 17H294" stroke="#c94e14" stroke-width="1.4" opacity="0.65"/>
+<rect x="466.0" y="11" width="68.0" height="20" rx="4" fill="#fbf8f3" stroke="#dcd3c6" stroke-width="1"/>
+<text x="500.0" y="24.5" fill="#c94e14" font-size="9.5" class="m" letter-spacing="1.0" text-anchor="middle" font-weight="600">001–003</text>
+<g fill="none" stroke="#61584f" stroke-width="0.9" opacity="0.65"><circle cx="549.0" cy="21.0" r="2.8"/><path d="M543.7 21.0H554.3M549.0 15.7V26.3"/></g>
+</svg>

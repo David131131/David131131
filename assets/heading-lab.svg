@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="40" viewBox="0 0 960 40" role="img" aria-labelledby="title">
+<title id="title">Lab Notes — 実験記録</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}.tab{font-variant-numeric:tabular-nums}</style>
+<rect x="4" y="16.5" width="9" height="9" rx="1.5" fill="#ff9a58" transform="rotate(45 8.5 21)"/>
+<text x="22" y="28" fill="#fff0db" font-size="21" font-weight="700">Lab Notes</text>
+<text x="136" y="27" fill="#9aa6bc" font-size="11.5" class="m">実験記録</text>
+<path d="M204 21H792.0" stroke="#2c3445" stroke-width="1"/>
+<path d="M208 17H240" stroke="#ff9a58" stroke-width="1.4" opacity="0.65"/>
+<rect x="804.0" y="11" width="130.0" height="20" rx="4" fill="#10141e" stroke="#2b3344" stroke-width="1"/>
+<text x="869.0" y="24.5" fill="#ff9a58" font-size="9.5" class="m" letter-spacing="1.0" text-anchor="middle" font-weight="600">EXP // LIVE SYNC</text>
+<g fill="none" stroke="#9aa6bc" stroke-width="0.9" opacity="0.65"><circle cx="949.0" cy="21.0" r="2.8"/><path d="M943.7 21.0H954.3M949.0 15.7V26.3"/></g>
+</svg>
