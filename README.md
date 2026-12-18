@@ -10,7 +10,7 @@
 
 <p>Can a model predict Counter-Strike matches better than Elo? That’s what I’m testing with <a href="https://github.com/David131131/CSMPA">CSMPA</a>. After hours, I build games for friends and bring a little <em>Steins;Gate</em> to my desktop.</p>
 
-<h2>Selected projects　<sub><samp>未来ガジェット研究所</samp></sub></h2>
+<h2>Projects <sub><samp>未来ガジェット研究所</samp></sub></h2>
 
 <p>
   <a href="https://github.com/David131131/CSMPA">
