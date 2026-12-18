@@ -123,6 +123,7 @@
   <ul>
     <li><strong>World line <code>1.048596</code></strong> is the Steins Gate divergence number — where Makise Kurisu is still around and the Future Gadget Lab keeps running experiments.</li>
     <li><strong>Auto-synced telemetry:</strong> every SVG on this page is generated deterministically by <a href="./scripts/build_profile.py"><code>scripts/build_profile.py</code></a> (zero external badge services, pure Python stdlib). A daily <a href="./.github/workflows/update-profile.yml">GitHub Actions workflow</a> pulls live metrics from <a href="https://github.com/David131131/CSMPA/blob/main/web/data/metrics.json"><code>CSMPA</code></a> and public contribution history, renders both dark and light themes for desktop and mobile, and modulates the footer oscilloscope with the last 60 days of commits.</li>
+    <li><strong>Banner art:</strong> screenshots from the <em>Steins;Gate</em> TV anime (White Fox / MAGES.), sourced via the <a href="https://steins-gate.fandom.com/wiki/Kurisu_Makise/Gallery">Steins;Gate Wiki</a>.</li>
     <li><strong>Accessibility:</strong> every animated SVG respects <code>prefers-reduced-motion</code> and includes descriptive <code>&lt;title&gt;</code> / <code>alt</code> text.</li>
   </ul>
 </details>
