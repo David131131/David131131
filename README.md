@@ -9,11 +9,13 @@
   </picture>
 </p>
 
-<p>I’m <strong>Kur1ss</strong>, a first-year <strong>Data Science</strong> student at <strong>New York University (NYU)</strong>. I’m aiming for research in machine learning — especially probabilistic modeling, calibration, and honest out-of-sample evaluation.</p>
+<p>I’m <strong>Kur1ss</strong>, a first-year <strong>Data Science</strong> student at <strong>New York University (NYU)</strong>. I’m aiming for research in machine learning — especially probabilistic modeling, calibration, and honest out-of-sample evaluation — and I like turning those ideas into real projects I can test against new data.</p>
 
 <ul>
-  <li>Fluent in <strong>Python</strong> and <strong>Java</strong>; comfortable building end-to-end pipelines, interactive web apps, and desktop tools.</li>
-  <li>Currently studying how to train models and stress-test how well their probabilities generalize to unseen data.</li>
+  <li><strong>Languages:</strong> comfortable working with <strong>Python</strong> and <strong>Java</strong>, plus a little <strong>JavaScript</strong> for light frontend work and small tools.</li>
+  <li><strong>How I build:</strong> I focus on problem framing, architecture, and verification — leaning on AI coding agents to move faster, then reading, debugging, and stress-testing what ships (from data pipelines to interactive web apps and desktop tools).</li>
+  <li><strong>ML so far:</strong> I’ve covered most of the core machine learning fundamentals, and trained my own pre-match CS2 prediction model — <a href="https://github.com/David131131/CSMPA"><strong>CSMPA</strong></a> (<a href="https://csmpa.cn/">live predictions ↗</a>).</li>
+  <li><strong>Next up:</strong> going deeper into statistical theory, deep learning, and stricter ways to audit probabilistic models on unseen data.</li>
 </ul>
 
 <p>
