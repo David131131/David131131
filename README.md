@@ -6,9 +6,12 @@
   </picture>
 </p>
 
-<p>I’m <strong>Kur1ss</strong>, a first-year <strong>Data Science</strong> student fluent in <strong>Python</strong> and <strong>Java</strong>. I’m exploring <strong>machine learning</strong> with the goal of doing research.</p>
+<p>I’m <strong>Kur1ss</strong>, a first-year <strong>Data Science</strong> student at <strong>New York University (NYU)</strong>. I hope to pursue research in machine learning.</p>
 
-<p>Can a model predict Counter-Strike matches better than Elo? That’s what I’m testing with <a href="https://github.com/David131131/CSMPA">CSMPA</a>. After hours, I build games for friends and bring a little <em>Steins;Gate</em> to my desktop.</p>
+<ul>
+  <li>I’m fluent in <strong>Python</strong> and <strong>Java</strong>.</li>
+  <li>I’m currently learning how to train machine learning models and evaluate how well they perform on new data.</li>
+</ul>
 
 <h2>Projects <sub><samp>未来ガジェット研究所</samp></sub></h2>
 
