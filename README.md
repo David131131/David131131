@@ -1,105 +1,103 @@
 <p align="center">
-  <img src="./assets/banner.webp" width="100%" alt="Kur1ss · World line 1.048596"><br>
   <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/terminal-sm-light.svg">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/terminal-sm.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp">
+    <img src="./assets/banner.webp" width="100%" alt="Kur1ss · Steins;Gate · 1.048596">
+  </picture><br>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/terminal-sm-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/terminal-sm.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal.svg">
-    <img src="./assets/terminal.svg" width="100%" alt="Hello, I’m Kur1ss. · Divergence 1.048596">
+    <img src="./assets/terminal.svg" width="100%" alt="Hello, I’m Kur1ss. · World line 1.048596">
   </picture>
 </p>
 
-<p>I’m <strong>Kur1ss</strong>, a first-year <strong>Data Science</strong> student at <strong>New York University (NYU)</strong>. I’m aiming for research in machine learning — especially probabilistic modeling, calibration, and honest out-of-sample evaluation — and I like turning those ideas into real projects I can test against new data.</p>
+<p>I’m <strong>Kur1ss</strong>, a first-year <strong>Data Science</strong> student at <strong>New York University (NYU)</strong>. I’m interested in <strong>machine learning research</strong>, especially how to measure uncertainty in model predictions.</p>
 
 <ul>
-  <li><strong>Languages:</strong> comfortable working with <strong>Python</strong> and <strong>Java</strong>, plus a little <strong>JavaScript</strong> for light frontend work and small tools.</li>
-  <li><strong>How I build:</strong> I focus on problem framing, architecture, and verification — leaning on AI coding agents to move faster, then reading, debugging, and stress-testing what ships (from data pipelines to interactive web apps and desktop tools).</li>
-  <li><strong>ML so far:</strong> I’ve covered most of the core machine learning fundamentals, and trained my own pre-match CS2 prediction model — <a href="https://github.com/David131131/CSMPA"><strong>CSMPA</strong></a> (<a href="https://csmpa.cn/">live predictions ↗</a>).</li>
-  <li><strong>Next up:</strong> going deeper into statistical theory, deep learning, and stricter ways to audit probabilistic models on unseen data.</li>
+  <li>I work mainly in <strong>Python</strong> and <strong>Java</strong>, with a little JavaScript for web tools.</li>
+  <li>I’m currently studying <strong>statistical theory</strong> and <strong>deep learning</strong>.</li>
 </ul>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/telemetry-sm-light.svg">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/telemetry-sm.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry.svg">
-    <img src="./assets/telemetry.svg" width="100%" alt="Lab telemetry: NYU DS, CSMPA metrics, and GitHub activity">
-  </picture>
-</p>
+<h2>Projects <sub><samp>未来ガジェット研究所</samp></sub></h2>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/heading-projects-sm-light.svg">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/heading-projects-sm.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/heading-projects-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-projects.svg">
-    <img src="./assets/heading-projects.svg" width="100%" alt="Projects — 未来ガジェット研究所">
-  </picture>
-</p>
-
-<p>
-  <a href="https://github.com/David131131/CSMPA">
+  <a href="https://github.com/David131131/agent-hub">
     <picture>
-      <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/csmpa-sm-light.svg">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/csmpa-sm.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/csmpa-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/csmpa.svg">
-      <img src="./assets/csmpa.svg" width="100%" alt="CSMPA — Pre-match CS2 win probabilities, Major Pick’Em, and live model audits.">
-    </picture>
-  </a><br>
-  <sub>&nbsp;&nbsp;<a href="https://csmpa.cn/">Live predictions ↗</a> &nbsp;·&nbsp; <a href="https://csmpa.cn/pickem/">Major Pick’Em ↗</a> &nbsp;·&nbsp; <a href="https://csmpa.cn/?view=model">Model evaluation ↗</a> &nbsp;·&nbsp; <a href="https://csmpa.cn/zh/">简体中文</a></sub>
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/heading-lab-sm-light.svg">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/heading-lab-sm.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/heading-lab-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-lab.svg">
-    <img src="./assets/heading-lab.svg" width="100%" alt="Lab Notes — 実験記録">
-  </picture>
-</p>
-
-<p>
-  <a href="https://csmpa.cn/?view=model">
-    <picture>
-      <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/lab-notes-sm-light.svg">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/lab-notes-sm.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/lab-notes-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-notes.svg">
-      <img src="./assets/lab-notes.svg" width="100%" alt="CSMPA probability calibration reliability diagram and BO3/BO5 replay benchmark">
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/agent-hub-sm-light.svg">
+      <source media="(max-width: 600px)" srcset="./assets/agent-hub-sm.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/agent-hub-light.svg">
+      <img src="./assets/agent-hub.svg" width="100%" alt="Agent Hub · A desktop studio for coding agents · TypeScript, React and Electron">
     </picture>
   </a>
 </p>
 
+<p>I built <a href="https://github.com/David131131/agent-hub"><strong>Agent Hub</strong></a> to coordinate Codex, Claude Code, Gemini and DeepSeek. I can ask Codex to edit a copy of my project, send selected changes to Gemini for review, and try them before I accept them.</p>
+
+<p><a href="https://github.com/David131131/agent-hub/releases"><strong>Releases ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/David131131/agent-hub#first-project">Quick start</a> &nbsp;·&nbsp; <a href="https://github.com/David131131/agent-hub#connect-your-agents">Agents</a></p>
+
+<details>
+  <summary><strong>Watch the pixel studio demo</strong></summary>
+  <p>In this simulated radio app project, Claude and Gemini have finished the layout and search. Codex and DeepSeek are working on playback and keyboard tests.</p>
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/studio.gif">
+    <img src="./assets/studio.png" width="100%" alt="Four agent desks and task cards for the Pine Radio demo. Two of four tasks are complete.">
+  </picture>
+</details>
+
+<p>
+  <a href="https://github.com/David131131/CSMPA">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/csmpa-sm-light.svg">
+      <source media="(max-width: 600px)" srcset="./assets/csmpa-sm.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/csmpa-light.svg">
+      <img src="./assets/csmpa.svg" width="100%" alt="CSMPA · Counter-Strike 2 match forecasts · Historical replay and pre-match accuracy">
+    </picture>
+  </a>
+</p>
+
+<p>Do teams with a predicted 70% chance of winning actually win seven times out of ten? With <a href="https://github.com/David131131/CSMPA"><strong>CSMPA</strong></a>, I publish Counter-Strike 2 forecasts before kickoff and compare them with Elo. The scoreboard separates those forecasts from historical replays.</p>
+
+<p><a href="https://csmpa.cn/"><strong>Match desk ↗</strong></a> &nbsp;·&nbsp; <a href="https://csmpa.cn/?view=record">Record</a> &nbsp;·&nbsp; <a href="https://csmpa.cn/?view=model">Model</a> &nbsp;·&nbsp; <a href="https://csmpa.cn/pickem/">Pick’Em</a></p>
+
+<details>
+  <summary><strong>Calibration and benchmarks</strong></summary>
+  <p>Each dot groups forecasts with similar probabilities. A dot below the diagonal means the favorites won less often than predicted. The calibration plot and the best-of-three and best-of-five replay use different samples.</p>
+  <p>
+  <a href="https://csmpa.cn/?view=model">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/lab-notes-sm-light.svg">
+      <source media="(max-width: 600px)" srcset="./assets/lab-notes-sm.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/lab-notes-light.svg">
+      <img src="./assets/lab-notes.svg" width="100%" alt="Observed versus predicted wins, historical replay benchmarks, and pre-match log loss compared with Elo">
+    </picture>
+  </a>
+  </p>
+  <p><sub>Lower log loss and Brier scores are better. <a href="https://github.com/David131131/CSMPA/blob/main/web/data/metrics.json">Source data</a></sub></p>
+</details>
+
+<h2>Activity <sub><samp>実験記録</samp></sub></h2>
+
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/activity-sm-light.svg">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/activity-sm.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity-sm-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/activity-sm.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity.svg">
-    <img src="./assets/activity.svg" width="100%" alt="GitHub contribution heatmap in Nixie amber">
+    <img src="./assets/activity.svg" width="100%" alt="GitHub contribution history in amber">
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/signal-sm-light.svg">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/signal-sm.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/signal-sm-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/signal-sm.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/signal-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/signal.svg">
-    <img src="./assets/signal.svg" width="100%" alt="El Psy Kongroo. — oscilloscope trace modulated by the last 60 days of commits.">
+    <img src="./assets/signal.svg" width="100%" alt="El Psy Kongroo. · Oscilloscope trace of my last 60 days of GitHub contributions">
   </picture>
 </p>
 
 <details>
-  <summary><sub>Lab Note · Why <code>1.048596</code>, and how this page stays live</sub></summary>
-  <br>
-  <ul>
-    <li><strong>World line <code>1.048596</code></strong> is the Steins Gate divergence number — where Makise Kurisu is still around and the Future Gadget Lab keeps running experiments.</li>
-    <li><strong>Auto-synced telemetry:</strong> every SVG on this page is generated deterministically by <a href="./scripts/build_profile.py"><code>scripts/build_profile.py</code></a> (zero external badge services, pure Python stdlib). A daily <a href="./.github/workflows/update-profile.yml">GitHub Actions workflow</a> pulls live metrics from <a href="https://github.com/David131131/CSMPA/blob/main/web/data/metrics.json"><code>CSMPA</code></a> and public contribution history, renders both dark and light themes for desktop and mobile, and modulates the footer oscilloscope with the last 60 days of commits.</li>
-    <li><strong>Banner art:</strong> screenshots from the <em>Steins;Gate</em> TV anime (White Fox / MAGES.), sourced via the <a href="https://steins-gate.fandom.com/wiki/Kurisu_Makise/Gallery">Steins;Gate Wiki</a>.</li>
-    <li><strong>Accessibility:</strong> every animated SVG respects <code>prefers-reduced-motion</code> and includes descriptive <code>&lt;title&gt;</code> / <code>alt</code> text.</li>
-  </ul>
+  <summary>Behind the profile · <samp>1.048596</samp></summary>
+  <p>The number on the display is a nod to <em>Steins;Gate</em>. The counter cycles between that world line and CSMPA’s historical replay accuracy. The oscilloscope traces my last 60 days of GitHub contributions.</p>
+  <p>A <a href="./.github/workflows/update-profile.yml">daily workflow</a> runs a <a href="./scripts/build_profile.py">Python script</a> to refresh the charts. The artwork adapts to light and dark themes, narrow screens and reduced motion.</p>
+  <p><sub>Light banner frames from <em>Steins;Gate</em> (White Fox / MAGES.) via the <a href="https://steins-gate.fandom.com/wiki/Kurisu_Makise/Gallery">Steins;Gate Wiki</a>. Dark banner illustrated with AI. Pixel studio recording from <a href="https://github.com/David131131/agent-hub/tree/main/docs/images/showcase">Agent Hub</a>.</sub></p>
 </details>

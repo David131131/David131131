@@ -64,41 +64,9 @@
     ],
     "calib_n": 682
   },
-  "repos": {
-    "agent-hub": {
-      "stars": 0,
-      "forks": 0,
-      "license": null,
-      "pushed_at": "2026-12-29"
-    },
-    "CSMPA": {
-      "stars": 1,
-      "forks": 0,
-      "license": null,
-      "pushed_at": "2026-12-25"
-    },
-    "David131131": {
-      "stars": 0,
-      "forks": 0,
-      "license": null,
-      "pushed_at": "2026-12-28"
-    },
-    "makise-kurisu-desktop-pet": {
-      "stars": 7,
-      "forks": 0,
-      "license": "MIT",
-      "pushed_at": "2026-08-27"
-    },
-    "PartyGame": {
-      "stars": 0,
-      "forks": 0,
-      "license": null,
-      "pushed_at": "2026-12-11"
-    }
-  },
   "contributions": {
-    "total": 521,
-    "active_days": 37,
+    "total": 458,
+    "active_days": 24,
     "last_30": 458,
     "peak_count": 192,
     "peak_date": "2026-12-20",
@@ -1275,8 +1243,8 @@
       },
       {
         "date": "2026-08-19",
-        "count": 7,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-20",
@@ -1315,8 +1283,8 @@
       },
       {
         "date": "2026-08-27",
-        "count": 1,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-28",
@@ -1560,18 +1528,18 @@
       },
       {
         "date": "2026-10-15",
-        "count": 4,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-16",
-        "count": 15,
-        "level": 2
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-17",
-        "count": 7,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-18",
@@ -1590,28 +1558,28 @@
       },
       {
         "date": "2026-10-21",
-        "count": 1,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-22",
-        "count": 6,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-23",
-        "count": 7,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-24",
-        "count": 2,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-25",
-        "count": 3,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-26",
@@ -1620,8 +1588,8 @@
       },
       {
         "date": "2026-10-27",
-        "count": 1,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-28",
@@ -1630,13 +1598,13 @@
       },
       {
         "date": "2026-10-29",
-        "count": 3,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-30",
-        "count": 6,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-31",
@@ -1840,7 +1808,7 @@
       },
       {
         "date": "2026-12-10",
-        "count": 7,
+        "count": 6,
         "level": 1
       },
       {
@@ -1940,7 +1908,7 @@
       },
       {
         "date": "2026-12-30",
-        "count": 1,
+        "count": 2,
         "level": 1
       }
     ]
