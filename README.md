@@ -52,32 +52,6 @@
 </p>
 
 <p>
-  <a href="https://github.com/David131131/PartyGame">
-    <picture>
-      <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/party-sm-light.svg">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/party-sm.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/party-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/party.svg">
-      <img src="./assets/party.svg" width="100%" alt="PartyGame — Eight pixel-art multiplayer mini-games with room codes and solo bots.">
-    </picture>
-  </a><br>
-  <sub>&nbsp;&nbsp;<a href="https://partygame-slime-arcade.amplepika131.chatgpt.site/home">Play online ↗</a> &nbsp;·&nbsp; <a href="https://github.com/David131131/PartyGame#mini-games">Eight mini-games guide</a></sub>
-</p>
-
-<p>
-  <a href="https://github.com/David131131/makise-kurisu-desktop-pet">
-    <picture>
-      <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/desktop-sm-light.svg">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/desktop-sm.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/desktop-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/desktop.svg">
-      <img src="./assets/desktop.svg" width="100%" alt="Makise Kurisu Desktop Pet — She flinches when my coding agent hits an error.">
-    </picture>
-  </a><br>
-  <sub>&nbsp;&nbsp;<a href="https://github.com/David131131/makise-kurisu-desktop-pet#readme">macOS &amp; Windows + DSH plugin</a> &nbsp;·&nbsp; <a href="https://github.com/David131131/makise-kurisu-desktop-pet/blob/main/LICENSE">MIT License</a></sub>
-</p>
-
-<p>
   <picture>
     <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/heading-lab-sm-light.svg">
     <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/heading-lab-sm.svg">
