@@ -4,10 +4,10 @@
     <img src="./assets/banner.webp" width="100%" alt="Kur1ss · Steins;Gate · 1.048596">
   </picture><br>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/terminal-sm-light.svg">
-    <source media="(max-width: 600px)" srcset="./assets/terminal-sm.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-    <img src="./assets/terminal.svg" width="100%" alt="Hello, I’m Kur1ss. · World line 1.048596">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/lab-console-sm-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/lab-console-sm.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/lab-console-light.svg">
+    <img src="./assets/lab-console.svg" width="100%" alt="Hello, I’m Kur1ss. · World line 1.048596">
   </picture>
 </p>
 
@@ -47,10 +47,10 @@
 <p>
   <a href="https://github.com/David131131/CSMPA">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/csmpa-sm-light.svg">
-      <source media="(max-width: 600px)" srcset="./assets/csmpa-sm.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/csmpa-light.svg">
-      <img src="./assets/csmpa.svg" width="100%" alt="CSMPA · Counter-Strike 2 match forecasts · Historical replay and pre-match accuracy">
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/csmpa-scoreboard-sm-light.svg">
+      <source media="(max-width: 600px)" srcset="./assets/csmpa-scoreboard-sm.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/csmpa-scoreboard-light.svg">
+      <img src="./assets/csmpa-scoreboard.svg" width="100%" alt="CSMPA · Counter-Strike 2 match forecasts · Historical replay and pre-match accuracy">
     </picture>
   </a>
 </p>
@@ -65,10 +65,10 @@
   <p>
   <a href="https://csmpa.cn/?view=model">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/lab-notes-sm-light.svg">
-      <source media="(max-width: 600px)" srcset="./assets/lab-notes-sm.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/lab-notes-light.svg">
-      <img src="./assets/lab-notes.svg" width="100%" alt="Observed versus predicted wins, historical replay benchmarks, and pre-match log loss compared with Elo">
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/calibration-sm-light.svg">
+      <source media="(max-width: 600px)" srcset="./assets/calibration-sm.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/calibration-light.svg">
+      <img src="./assets/calibration.svg" width="100%" alt="Observed versus predicted wins, historical replay benchmarks, and pre-match log loss compared with Elo">
     </picture>
   </a>
   </p>
@@ -79,19 +79,19 @@
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity-sm-light.svg">
-    <source media="(max-width: 600px)" srcset="./assets/activity-sm.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-    <img src="./assets/activity.svg" width="100%" alt="GitHub contribution history in amber">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/contributions-sm-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/contributions-sm.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
+    <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution history in amber">
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/signal-sm-light.svg">
-    <source media="(max-width: 600px)" srcset="./assets/signal-sm.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/signal-light.svg">
-    <img src="./assets/signal.svg" width="100%" alt="El Psy Kongroo. · Oscilloscope trace of my last 60 days of GitHub contributions">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/oscilloscope-sm-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/oscilloscope-sm.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/oscilloscope-light.svg">
+    <img src="./assets/oscilloscope.svg" width="100%" alt="El Psy Kongroo. · Oscilloscope trace of my last 60 days of GitHub contributions">
   </picture>
 </p>
 

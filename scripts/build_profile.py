@@ -1085,12 +1085,12 @@ def asset_name(base: str, theme: str, mobile: bool) -> str:
 def generate_all(snap: dict[str, Any]) -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     builders = {
-        "terminal": render_terminal,
+        "lab-console": render_terminal,
         "agent-hub": render_hub,
-        "csmpa": render_csmpa,
-        "lab-notes": render_lab_notes,
-        "activity": render_activity,
-        "signal": render_signal,
+        "csmpa-scoreboard": render_csmpa,
+        "calibration": render_lab_notes,
+        "contributions": render_activity,
+        "oscilloscope": render_signal,
     }
     count = 0
     for name, fn in builders.items():
