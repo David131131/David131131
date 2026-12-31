@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30",
+  "synced_at": "2026-12-31",
   "csmpa": {
     "generated_at": "2026-12-24",
     "revision": "bo35-committee-v1",
@@ -65,9 +65,9 @@
     "calib_n": 682
   },
   "contributions": {
-    "total": 458,
+    "total": 460,
     "active_days": 24,
-    "last_30": 458,
+    "last_30": 421,
     "peak_count": 192,
     "peak_date": "2026-12-20",
     "days": [
@@ -1908,8 +1908,13 @@
       },
       {
         "date": "2026-12-30",
-        "count": 2,
+        "count": 4,
         "level": 1
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "level": 0
       }
     ]
   }
